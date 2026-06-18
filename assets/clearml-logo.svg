@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-label="ClearML logo style">
+  <defs>
+    <linearGradient id="g" x1="50" y1="270" x2="270" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#13B5EA"/>
+      <stop offset="0.52" stop-color="#43E0C5"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="320" rx="48" fill="#071421"/>
+  <path d="M70 206 126 110h58l-56 96H70Z" fill="url(#g)"/>
+  <path d="M132 226 211 90h29l-79 136h-29Z" fill="#E8FBFF" opacity="0.95"/>
+  <path d="M175 226 231 130h26l-56 96h-26Z" fill="#13B5EA"/>
+  <text x="310" y="190" fill="#E8FBFF" font-family="Inter, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="-1">ClearML</text>
+  <text x="314" y="236" fill="#8FB7C6" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">read-only experiment inspector</text>
+</svg>

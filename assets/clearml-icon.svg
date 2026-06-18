@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ClearML icon">
+  <defs>
+    <linearGradient id="g" x1="74" y1="438" x2="438" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#13B5EA"/>
+      <stop offset="0.52" stop-color="#43E0C5"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#071421"/>
+  <path d="M116 321 209 160h94L210 321h-94Z" fill="url(#g)"/>
+  <path d="M218 352 350 124h46L265 352h-47Z" fill="#E8FBFF" opacity="0.95"/>
+  <path d="M286 352 379 191h41L327 352h-41Z" fill="#13B5EA"/>
+</svg>

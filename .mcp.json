@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "clearml": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "clearml",
+        "--with",
+        "mcp",
+        "python",
+        "./mcp_server.py"
+      ],
+      "env": {},
+      "cwd": "."
+    }
+  }
+}

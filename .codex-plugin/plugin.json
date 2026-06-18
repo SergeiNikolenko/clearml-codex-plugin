@@ -1,0 +1,43 @@
+{
+  "name": "clearml",
+  "version": "0.1.0+codex.20260619-clearml-generic",
+  "description": "Read-only ClearML task search, scalar, log, event, snapshot, slice, and comparison tools for Codex.",
+  "author": {
+    "name": "Local developer"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "clearml",
+    "mlops",
+    "experiments",
+    "metrics",
+    "scalars",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ClearML",
+    "shortDescription": "Search and inspect ClearML tasks, metrics, logs, slices, snapshots, and comparisons.",
+    "longDescription": "ClearML gives Codex read-only tools for experiment tracking workflows: search tasks by project, tags, name, and status; discover scalar metric and variant names; read latest scalar values; fetch paginated scalar series; compare runs at a shared training step; export compact experiment slices; build ClearML compare URLs for official or self-hosted ClearML servers; inspect task metadata; and fetch task logs or raw events. Credentials stay in the standard ClearML SDK configuration or environment variables and are never passed as prompt-visible arguments.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "MCP",
+      "Skill",
+      "Read-only API",
+      "Experiment Search",
+      "Experiment Metrics",
+      "Task Logs",
+      "Run Comparison"
+    ],
+    "defaultPrompt": [
+      "Compare these ClearML tasks at the same step.",
+      "Show latest scalars and logs for this task.",
+      "Find metric names for this ClearML run."
+    ],
+    "brandColor": "#13B5EA",
+    "composerIcon": "./assets/clearml-icon.svg",
+    "logo": "./assets/clearml-logo.svg"
+  },
+  "skills": "./skills/"
+}
